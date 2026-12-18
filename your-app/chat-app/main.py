@@ -42,7 +42,7 @@ MAX_TURNS = 10
 
 # ===== ここからアプリ =====
 
-app = FastAPI(title='チャットアプリ')
+app = FastAPI(title='エラーヒント出し相棒チャット')
 
 
 class Message(BaseModel):
